@@ -198,8 +198,7 @@ if ($filter !== '') {
                     <td class="text-center">
                       <?php if (!empty($row['photo'])): ?>
                         <?php 
-                          $appFolder = explode('/', trim($_SERVER['REQUEST_URI'], '/'))[0];
-                          $path = "/" . $appFolder . "/webapps/penggajian/" . htmlspecialchars($row['photo']);
+                          $path = "/webapps/penggajian/" . htmlspecialchars($row['photo']);
                         ?>
                         <!-- Thumbnail -->
                         <img src="<?= $path ?>" alt="Foto Pegawai" class="img-thumbnail" style="width:35px;height:35px;cursor:pointer"

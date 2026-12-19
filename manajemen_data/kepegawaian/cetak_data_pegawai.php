@@ -69,8 +69,7 @@ mysqli_close($conn);
 
 // helper untuk foto
 function purl($path){
-  $appFolder = explode('/', trim($_SERVER['REQUEST_URI'], '/'))[0];
-  return "/" . $appFolder . "/webapps/penggajian/" . htmlspecialchars($path);
+  return "/webapps/penggajian/" . htmlspecialchars($path);
 }
 
 ?>

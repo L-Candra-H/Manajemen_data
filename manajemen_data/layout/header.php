@@ -87,8 +87,8 @@ $currentPage = basename($_SERVER['PHP_SELF']); // ambil nama file aktif
       $scriptName = $_SERVER['SCRIPT_NAME'] ?? '';
       $parts = explode('/', trim($scriptName, '/'));
       $basePath = '/logout.php';
-      if (count($parts) >= 2) {
-          $basePath = '/' . $parts[0] . '/' . $parts[1] . '/logout.php';
+      if (count($parts) >= 1 && !empty($parts[0])) {
+          $basePath = '/' . $parts[0] . '/logout.php';
       }
     ?>
     <a href="<?= $basePath ?>" 

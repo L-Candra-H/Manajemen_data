@@ -10,16 +10,7 @@
   </div>
   <div class="footer-right" id="clock">
     <!-- isi awal dari PHP -->
-    <?php
-    $fmt = new IntlDateFormatter(
-        'id_ID',
-        IntlDateFormatter::FULL,
-        IntlDateFormatter::MEDIUM,
-        'Asia/Jakarta',
-        IntlDateFormatter::GREGORIAN
-    );
-    echo $fmt->format(new DateTime());
-    ?>
+    <?= strftime("%A, %d %B %Y %H:%M:%S") ?>
   </div>
 </footer>
 
